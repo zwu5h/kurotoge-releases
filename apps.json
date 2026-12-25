@@ -16,7 +16,7 @@
       "iconURL": "https://zwu5h.github.io/kurotoge-releases/icon.png",
       "tintColor": "#D2261B",
       "category": "games",
-      "localizedDescription": "Japanisches Arcade-Rennspiel auf nächtlichen Bergpässen.\n\nDiese frühe Version misst die Leistung: Zwei Autos fahren die Strecke von selbst ab. Selbst lenken kommt später.",
+      "localizedDescription": "Japanisches Arcade-Rennspiel auf nächtlichen Bergpässen.\n\nFrühe Version mit einem Duell bergab: anbremsen, einlenken, driften. Steuerung per Touch, Neigung oder Controller.",
       "screenshots": [
         {
           "imageURL": "https://zwu5h.github.io/kurotoge-releases/screenshots/1-fahrt.png",
@@ -35,6 +35,15 @@
         }
       ],
       "versions": [
+        {
+          "version": "0.3.0",
+          "buildVersion": "4",
+          "date": "2026-12-26T00:38:35+01:00",
+          "localizedDescription": "Erstes spielbares Duell gegen Gaku. Lenken mit Tasten, Neigung oder Controller, Drift mit deutlichem Winkel, HUD, Pause und Ergebnis mit Zwischenzeiten.",
+          "downloadURL": "https://github.com/zwu5h/kurotoge-releases/releases/download/v0.3.0/Kurotoge.ipa",
+          "size": 6173877,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.2.0",
           "buildVersion": "3",
