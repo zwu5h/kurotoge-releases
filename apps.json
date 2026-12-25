@@ -1,0 +1,55 @@
+{
+  "name": "KUROTOGE",
+  "subtitle": "Nächtliche Duelle auf japanischen Bergpässen",
+  "iconURL": "https://zwu5h.github.io/kurotoge-releases/icon.png",
+  "website": "https://zwu5h.github.io/kurotoge-releases/",
+  "tintColor": "#D2261B",
+  "featuredApps": [
+    "de.kurotoge.app"
+  ],
+  "apps": [
+    {
+      "name": "KUROTOGE",
+      "bundleIdentifier": "de.kurotoge.app",
+      "developerName": "zwu5h",
+      "subtitle": "Arcade-Rennspiel, frühe Testversion",
+      "iconURL": "https://zwu5h.github.io/kurotoge-releases/icon.png",
+      "tintColor": "#D2261B",
+      "category": "games",
+      "localizedDescription": "Japanisches Arcade-Rennspiel auf nächtlichen Bergpässen.\n\nDiese frühe Version misst die Leistung: Zwei Autos fahren die Strecke von selbst ab. Selbst lenken kommt später.",
+      "screenshots": [
+        {
+          "imageURL": "https://zwu5h.github.io/kurotoge-releases/screenshots/1-fahrt.png",
+          "width": 2622,
+          "height": 1206
+        },
+        {
+          "imageURL": "https://zwu5h.github.io/kurotoge-releases/screenshots/2-kehre.png",
+          "width": 2622,
+          "height": 1206
+        },
+        {
+          "imageURL": "https://zwu5h.github.io/kurotoge-releases/screenshots/3-titel.png",
+          "width": 2622,
+          "height": 1206
+        }
+      ],
+      "versions": [
+        {
+          "version": "0.1.1",
+          "buildVersion": "2",
+          "date": "2026-12-25T23:57:00+01:00",
+          "localizedDescription": "Erste Testversion: Messfahrt mit zwei Autos auf der Strecke Kurotoge, Leistungsanzeige und Protokoll zum Teilen.",
+          "downloadURL": "https://github.com/zwu5h/kurotoge-releases/releases/download/v0.1.1/Kurotoge.ipa",
+          "size": 5436533,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
