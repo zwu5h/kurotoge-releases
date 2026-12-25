@@ -36,6 +36,15 @@
       ],
       "versions": [
         {
+          "version": "0.2.0",
+          "buildVersion": "3",
+          "date": "2026-12-26T00:10:40+01:00",
+          "localizedDescription": "Neuer eigener Metal-Renderer mit dem Ziel 120 FPS. Besseres Licht von Scheinwerfern und Laternen, Reifenrauch in schnellen Kurven.",
+          "downloadURL": "https://github.com/zwu5h/kurotoge-releases/releases/download/v0.2.0/Kurotoge.ipa",
+          "size": 5740018,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.1.1",
           "buildVersion": "2",
           "date": "2026-12-25T23:57:00+01:00",
