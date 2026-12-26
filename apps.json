@@ -36,6 +36,15 @@
       ],
       "versions": [
         {
+          "version": "0.6.0",
+          "buildVersion": "7",
+          "date": "2026-12-26T14:24:16+01:00",
+          "localizedDescription": "Neuer Titel mit Demofahrt, Modus-, Auto- und Musikwahl, VS-Screen, zwei eigene Eurobeat-Titel, Kitao LF2 fahrbar, Rang im Ergebnis",
+          "downloadURL": "https://github.com/zwu5h/kurotoge-releases/releases/download/v0.6.0/Kurotoge.ipa",
+          "size": 6774467,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.5.0",
           "buildVersion": "6",
           "date": "2026-12-26T12:48:46+01:00",
