@@ -16,7 +16,7 @@
       "iconURL": "https://zwu5h.github.io/kurotoge-releases/icon.png",
       "tintColor": "#D2261B",
       "category": "games",
-      "localizedDescription": "Japanisches Arcade-Rennspiel auf nächtlichen Bergpässen.\n\nFrühe Version mit einem Duell bergab: anbremsen, einlenken, driften. Steuerung per Touch, Neigung oder Controller.",
+      "localizedDescription": "Japanisches Arcade-Rennspiel auf nächtlichen Bergpässen.\n\nFrühe Version mit Karriere, vier Strecken und sieben Rivalen: anbremsen, einlenken, driften. Steuerung per Touch, Neigung oder Controller.",
       "screenshots": [
         {
           "imageURL": "https://zwu5h.github.io/kurotoge-releases/screenshots/1-fahrt.png",
@@ -35,6 +35,15 @@
         }
       ],
       "versions": [
+        {
+          "version": "0.11.0",
+          "buildVersion": "13",
+          "date": "2026-12-26T19:38:21+01:00",
+          "localizedDescription": "Neu: Karriere mit vier Kapiteln, acht Duellen und kurzen Szenen im Manga-Stil. Drei neue Strecken: Kirisawa im Nebel, Tetsumi zwischen Beton und Galerien, Shiraha bergauf in der Dämmerung. Sechs neue Rivalen, jeder mit eigenem Fahrstil, dazu drei Schwierigkeiten. Strecke und Rivale sind im freien Duell frei wählbar. Haarnadeln sind etwas breiter und haben Richtungstafeln.",
+          "downloadURL": "https://github.com/zwu5h/kurotoge-releases/releases/download/v0.11.0/Kurotoge.ipa",
+          "size": 20109377,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.10.0",
           "buildVersion": "12",
