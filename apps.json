@@ -36,6 +36,15 @@
       ],
       "versions": [
         {
+          "version": "0.9.0",
+          "buildVersion": "11",
+          "date": "2026-12-26T17:11:29+01:00",
+          "localizedDescription": "Die Kollision ist neu: Autos stoßen jetzt mit der ganzen Karosserie an, drehen sich dabei und kleben nicht mehr an der Wand. Im Drift hält die Hilfe Nase und Heck von der Leitplanke fern. Pfeile, Pedale und Handbremse kommen ohne Hintergrund aus. Der Drift-Score steht frei im Bild und wechselt mit den Punkten die Farbe.",
+          "downloadURL": "https://github.com/zwu5h/kurotoge-releases/releases/download/v0.9.0/Kurotoge.ipa",
+          "size": 7143295,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.8.0",
           "buildVersion": "10",
           "date": "2026-12-26T16:23:20+01:00",
