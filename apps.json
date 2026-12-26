@@ -36,6 +36,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.0",
+          "buildVersion": "6",
+          "date": "2026-12-26T12:48:46+01:00",
+          "localizedDescription": "Auto deutlich leichter und schneller, direktere Lenkung. Neue Handbremse: Kehren gehen jetzt im Drift statt im Schritttempo. Dazu Sounds für Motor, Reifen, Wind, Aufprall und Menüs.",
+          "downloadURL": "https://github.com/zwu5h/kurotoge-releases/releases/download/v0.5.0/Kurotoge.ipa",
+          "size": 6254341,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.4.0",
           "buildVersion": "5",
           "date": "2026-12-26T12:29:57+01:00",
