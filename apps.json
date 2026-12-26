@@ -36,6 +36,15 @@
       ],
       "versions": [
         {
+          "version": "0.4.0",
+          "buildVersion": "5",
+          "date": "2026-12-26T12:29:57+01:00",
+          "localizedDescription": "Neues Fahrmodell: Lenkung bei jedem Tempo fein dosierbar, der Drift hält das Tempo. Deutlich kräftigere Beschleunigung. Dazu manuelle Schaltung, Stoßstangenkamera und mehr Haptik.",
+          "downloadURL": "https://github.com/zwu5h/kurotoge-releases/releases/download/v0.4.0/Kurotoge.ipa",
+          "size": 6186885,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.3.0",
           "buildVersion": "4",
           "date": "2026-12-26T00:38:35+01:00",
