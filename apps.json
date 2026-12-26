@@ -36,6 +36,15 @@
       ],
       "versions": [
         {
+          "version": "0.7.0",
+          "buildVersion": "8",
+          "date": "2026-12-26T15:40:10+01:00",
+          "localizedDescription": "Der Drift hält jetzt, wenn man in der Kurve kurz loslässt oder gegenlenkt. Größere Pfeiltasten, gezeichnete Pedale und ein Handbremshebel. HUD und Menüs in dünner Schrift im Stil älterer japanischer Automaten.",
+          "downloadURL": "https://github.com/zwu5h/kurotoge-releases/releases/download/v0.7.0/Kurotoge.ipa",
+          "size": 6802115,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.6.0",
           "buildVersion": "7",
           "date": "2026-12-26T14:24:16+01:00",
