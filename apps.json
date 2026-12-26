@@ -36,6 +36,15 @@
       ],
       "versions": [
         {
+          "version": "0.10.0",
+          "buildVersion": "12",
+          "date": "2026-12-26T18:00:48+01:00",
+          "localizedDescription": "Drift neu abgestimmt: Gegenlenken hält den Drift jetzt, statt ihn zu beenden. Haarnadeln verzeihen Fehler. Wer zu schnell ist, verliert Tempo und landet kaum noch in der Leitplanke. Zu schnell oder auf der Bremse eingelenkt, beginnt der Drift dort auch ohne Handbremse. Das Auto dreht sich weicher in den Drift und wieder heraus. Das Tempo steht ohne Hintergrund im Bild.",
+          "downloadURL": "https://github.com/zwu5h/kurotoge-releases/releases/download/v0.10.0/Kurotoge.ipa",
+          "size": 7143664,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.9.0",
           "buildVersion": "11",
           "date": "2026-12-26T17:11:29+01:00",
