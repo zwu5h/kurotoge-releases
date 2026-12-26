@@ -36,6 +36,15 @@
       ],
       "versions": [
         {
+          "version": "0.8.0",
+          "buildVersion": "10",
+          "date": "2026-12-26T16:23:20+01:00",
+          "localizedDescription": "Driften bringt jetzt Punkte: Drifts hintereinander ergeben Combos bis ×8, nah am Rivalen und dicht an der Wand gibt es mehr. Wer die Wand trifft, verliert die laufende Combo. Im Ergebnis stehen Driftrang, beste Combo und Rekord. Die Front beider Autos ist repariert, und die Modelle haben mehr Details.",
+          "downloadURL": "https://github.com/zwu5h/kurotoge-releases/releases/download/v0.8.0/Kurotoge.ipa",
+          "size": 7139327,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.7.1",
           "buildVersion": "9",
           "date": "2026-12-26T15:50:22+01:00",
