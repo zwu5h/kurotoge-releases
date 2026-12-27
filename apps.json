@@ -36,6 +36,15 @@
       ],
       "versions": [
         {
+          "version": "0.13.0",
+          "buildVersion": "15",
+          "date": "2026-12-27T01:36:29+01:00",
+          "localizedDescription": "Neu: Fünf Rivalen fahren jetzt eigene Autos: Keita einen Kastenwagen, Nobu einen Kombi, Tomoe eine Limousine, Masato einen Pick-up und Isamu ein Coupé von 1973. Die Szenen der Karriere zeigen die passenden Autos. Im VS-Bild stehen beide Autos im selben Maßstab.",
+          "downloadURL": "https://github.com/zwu5h/kurotoge-releases/releases/download/v0.13.0/Kurotoge.ipa",
+          "size": 23220063,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.12.0",
           "buildVersion": "14",
           "date": "2026-12-27T00:26:04+01:00",
