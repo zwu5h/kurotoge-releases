@@ -36,6 +36,15 @@
       ],
       "versions": [
         {
+          "version": "0.14.0",
+          "buildVersion": "16",
+          "date": "2026-12-27T13:22:01+01:00",
+          "localizedDescription": "Neu: Ein Ansager begleitet das Rennen, vom Start bis zum neuen Rekord. Im HUD sind jetzt Shiori und dein Rivale zu sehen. Das ganze Spiel nutzt eigene Schriften statt der Systemschrift. TAP TO START ist auf dem Titel immer lesbar.",
+          "downloadURL": "https://github.com/zwu5h/kurotoge-releases/releases/download/v0.14.0/Kurotoge.ipa",
+          "size": 35910523,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.13.0",
           "buildVersion": "15",
           "date": "2026-12-27T01:36:29+01:00",
