@@ -16,7 +16,7 @@
       "iconURL": "https://zwu5h.github.io/kurotoge-releases/icon.png",
       "tintColor": "#D2261B",
       "category": "games",
-      "localizedDescription": "Japanisches Arcade-Rennspiel auf nächtlichen Bergpässen.\n\nFrühe Version mit Karriere, elf Strecken, dreizehn Rivalen und fünf Spielarten: anbremsen, einlenken, driften. Steuerung per Touch, Neigung oder Controller.",
+      "localizedDescription": "Japanisches Arcade-Rennspiel auf nächtlichen Bergpässen und in der Stadt.\n\nFrühe Version mit Karriere, 15 Strecken, neunzehn Autos, dreizehn Rivalen und sieben Spielarten: anbremsen, einlenken, driften. Steuerung per Touch, Neigung oder Controller.",
       "screenshots": [
         {
           "imageURL": "https://zwu5h.github.io/kurotoge-releases/screenshots/1-fahrt.png",
@@ -35,6 +35,15 @@
         }
       ],
       "versions": [
+        {
+          "version": "0.18.0",
+          "buildVersion": "20",
+          "date": "2026-12-28T16:27:47+01:00",
+          "localizedDescription": "Neu: sechs Autos, jetzt neunzehn, mit Werten für Spitze, 0 bis 200, Haftung und Drift. Vier Strecken abseits der Pässe: Autobahn, Stadtring, Innenstadt und Hafen, alle in beiden Richtungen. Die Verfolgung hat eigene Regeln: dranbleiben, bis er aufgibt. Zwei neue Spielarten: In der Kraftprobe verliert Kraft, wer hinten liegt, im Nachtverkehr zählt knappes Überholen. Dazu vier neue Musiktitel, elf Aufträge und die Garage direkt im Hauptmenü. Bei Moduswahl und Spielart läuft kein Countdown mehr. Dein Spielstand bleibt erhalten. Diese Version ist auf dem iPhone noch nicht getestet.",
+          "downloadURL": "https://github.com/zwu5h/kurotoge-releases/releases/download/v0.18.0/Kurotoge.ipa",
+          "size": 95713356,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.17.0",
           "buildVersion": "19",
