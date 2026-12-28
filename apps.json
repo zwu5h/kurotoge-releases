@@ -36,6 +36,15 @@
       ],
       "versions": [
         {
+          "version": "0.17.0",
+          "buildVersion": "19",
+          "date": "2026-12-28T13:50:37+01:00",
+          "localizedDescription": "Neu: Die Geschichte geht weiter, mit zehn neuen Kapiteln und 20 Duellen in der Gegenrichtung. Am neuen Brett warten 52 Gefallen deiner Rivalen mit eigenen Szenen, 13 Touren und ein Aushang, der nie leer wird. Dazu ein Passbuch mit 132 Stempeln, 45 weitere Aufträge, vier neue Fahrerränge und 21 Farben, die es nur als Dank gibt. Shiori und alle Rivalen haben neue Porträts. Die Messfahrt liegt jetzt in den Optionen. Dein Spielstand bleibt erhalten. Diese Version ist auf dem iPhone noch nicht getestet.",
+          "downloadURL": "https://github.com/zwu5h/kurotoge-releases/releases/download/v0.17.0/Kurotoge.ipa",
+          "size": 69526796,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.16.0",
           "buildVersion": "18",
           "date": "2026-12-27T15:29:49+01:00",
